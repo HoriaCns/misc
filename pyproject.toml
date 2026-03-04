@@ -1,0 +1,8 @@
+[project]
+name = "cloudwatch-log-extractor"
+version = "0.1.0"
+description = "CloudWatch Logs Insights extractor for document data"
+requires-python = ">=3.9"
+dependencies = [
+    "boto3",
+]
